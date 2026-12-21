@@ -23,7 +23,7 @@ repositories {
 
 dependencies {
 	constraints {
-		implementation("at.yawk.lz4:lz4-java:1.15.0")
+		implementation("at.yawk.lz4:lz4-java:1.16.0")
 	}
 
 	implementation("org.springframework.boot:spring-boot-starter-actuator")
